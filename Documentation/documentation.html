@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Élan Movement Studio — Template Documentation</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --soft: #f2ede6;
+      --ink: #181412;
+      --muted: #635a55;
+      --primary: #b83b3b;
+      --gold: #c59b5f;
+      --border: #e5ddd3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .layout {
+      max-width: 68rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 2.25rem;
+      margin-bottom: 2rem;
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin: 0 0 0.5rem;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.4rem;
+      font-weight: 500;
+      margin: 0 0 0.75rem;
+      line-height: 1.1;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.65rem;
+      font-weight: 500;
+      margin: 2.5rem 0 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin: 1.4rem 0 0.4rem;
+    }
+    p { margin: 0 0 1rem; color: var(--muted); }
+    strong { color: var(--ink); }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.25rem;
+    }
+    nav.toc a {
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--soft);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+    }
+    nav.toc a:hover { border-color: var(--primary); color: var(--primary); }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+    pre {
+      background: #181412;
+      color: #faf8f5;
+      padding: 1rem 1.25rem;
+      border-radius: 0.65rem;
+      overflow-x: auto;
+      font-size: 0.88rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: var(--soft);
+      color: var(--ink);
+      padding: 0.15rem 0.35rem;
+      border-radius: 0.3rem;
+      font-size: 0.88em;
+    }
+    pre code { background: transparent; color: inherit; padding: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--soft);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+      gap: 0.75rem;
+      margin: 1rem 0;
+    }
+    .swatch {
+      border: 1px solid var(--border);
+      border-radius: 0.65rem;
+      padding: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .dot {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    ul { padding-left: 1.25rem; color: var(--muted); }
+    li { margin-bottom: 0.45rem; }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <header>
+      <p class="eyebrow">Documentation · Version 1.0.0</p>
+      <h1>Élan Movement Studio</h1>
+      <p>
+        Editorial multi-page React 19 + TypeScript + Tailwind CSS 4 template crafted for dance studios,
+        ballet &amp; contemporary academies, urban choreography schools, and performing arts lofts.
+        Customize copy, schedules, pricing, images, and brand colors without touching React components.
+      </p>
+      <nav class="toc" aria-label="Documentation sections">
+        <a href="#quick-start">Quick Start</a>
+        <a href="#production-build">Production Build</a>
+        <a href="#pages-routes">Pages &amp; Routes</a>
+        <a href="#whats-included">What's Included</a>
+        <a href="#customizing-content">Customizing Content</a>
+        <a href="#themes">Themes &amp; Palettes</a>
+        <a href="#test-ids">Test IDs</a>
+        <a href="#replacing-images">Replacing Images</a>
+        <a href="#deployment">Deployment (SPA)</a>
+        <a href="#before-publishing">Before Publishing</a>
+        <a href="#troubleshooting">Troubleshooting</a>
+        <a href="#security">Security</a>
+        <a href="#credits">Credits</a>
+      </nav>
+    </header>
+
+    <section id="quick-start">
+      <h2>1. Quick Start</h2>
+      <p><strong>Requirements:</strong> Node.js 20 or higher and npm.</p>
+      <pre><code>npm install
+npm run dev</code></pre>
+      <p>Open the local URL printed by Vite (typically <code>http://localhost:5173</code>) in your browser.</p>
+    </section>
+
+    <section id="production-build">
+      <h2>2. Production Build</h2>
+      <p>Type-check, bundle, and preview the static production site locally:</p>
+      <pre><code>npm run lint
+npm run build
+npm run preview</code></pre>
+      <p>The optimized static output is written to <code>dist/</code> with all fonts, styles, and icons self-hosted inside the bundle.</p>
+    </section>
+
+    <section id="pages-routes">
+      <h2>3. Pages &amp; Routes</h2>
+      <table>
+        <thead>
+          <tr><th>Route</th><th>View</th><th>Highlights</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>/</code></td><td>HomeView</td><td>Editorial hero with spotlight card, discipline marquee, animated metric counters, featured styles, studio philosophy, interactive room selector, faculty preview, testimonial carousel, closing CTA.</td></tr>
+          <tr><td><code>/programs</code></td><td>ProgramsView</td><td>Category-filterable dance programs with footwear notes, Youth Conservatory (ages 6–17), weekly snapshot, contextual booking links.</td></tr>
+          <tr><td><code>/instructors</code></td><td>InstructorsView</td><td>Resident choreographers filterable by discipline, expandable stage/company credits accordion, guest masterclasses.</td></tr>
+          <tr><td><code>/schedule</code></td><td>ScheduleView</td><td>Interactive weekly timetable filterable by day, dance style, level, and studio room with pre-filled booking links.</td></tr>
+          <tr><td><code>/locations</code></td><td>LocationsView</td><td>Two NYC studio cards with room specs, synchronized interactive SVG schematic map, and studio rental rates.</td></tr>
+          <tr><td><code>/pricing</code></td><td>PricingView</td><td>Monthly vs. Season Term billing switch, 4 membership tiers, privilege comparison matrix, and FAQ accordion.</td></tr>
+          <tr><td><code>/blog</code></td><td>BlogView</td><td>Category filters, live search input, featured showcase story, article grid, and full-article reader modal.</td></tr>
+          <tr><td><code>/contact</code></td><td>ContactView</td><td>Accessible trial class form with pre-fill state from other pages, direct concierge cards, schematic map, and arrival FAQ.</td></tr>
+        </tbody>
+      </table>
+      <p>Any unknown route (<code>*</code>) automatically redirects to <code>/</code> to keep canonical URLs clean.</p>
+    </section>
+
+    <section id="whats-included">
+      <h2>4. What's Included</h2>
+      <ul>
+        <li><code>src/content/</code> — All editable text, schedules, plans, faculty bios, SEO metadata, and routes.</li>
+        <li><code>src/views/</code> — 8 page views composing reusable sections and domain components.</li>
+        <li><code>src/sections/</code> — Shared page blocks (Header, Footer, PageHero, ClosingCta, Home sections, FaqSection).</li>
+        <li><code>src/components/</code> &amp; <code>src/features/</code> — Modular, presentational UI components.</li>
+        <li><code>src/hooks/</code> — Interactive state &amp; animation logic (theme, scroll reveal, View Transitions, counters, filters, carousel, form validation).</li>
+        <li><code>src/interfaces/</code> — Dedicated TypeScript interfaces (one per component).</li>
+        <li><code>src/helpers/</code> — Pure utilities (<code>slugify</code>, <code>resolveTestId</code>).</li>
+        <li><code>public/images/</code> — 12 cohesive local editorial images plus <code>favicon.svg</code>, <code>robots.txt</code>, <code>sitemap.xml</code>, and <code>llms.txt</code>.</li>
+      </ul>
+    </section>
+
+    <section id="customizing-content">
+      <h2>5. Customizing Content</h2>
+      <p>Every visible headline, paragraph, class time, instructor credit, price, and link lives inside <code>src/content/</code>:</p>
+      <ul>
+        <li><code>src/content/site.json</code> — Default theme (<code>"light"</code> or <code>"dark"</code>), page titles, SEO descriptions, canonical URL, and Schema.org business details.</li>
+        <li><code>src/content/header.json</code> &amp; <code>footer.json</code> — Navigation items, CTA labels, studio hours, and social links.</li>
+        <li><code>src/content/home.json</code> — Home hero, marquee items, stats counters, featured styles, rooms, faculty, and testimonials.</li>
+        <li><code>src/content/programs.ts</code>, <code>instructors.ts</code>, <code>schedule.ts</code>, <code>locations.ts</code>, <code>pricing.ts</code>, <code>blog.ts</code>, <code>contact.ts</code> — Typed data files for each internal page.</li>
+      </ul>
+    </section>
+
+    <section id="themes">
+      <h2>6. Themes &amp; Palettes</h2>
+      <p>The initial theme is controlled by <code>"theme": "light" | "dark"</code> in <code>src/content/site.json</code>. The header toggle switches themes cleanly in memory for the current session without using cookies or browser storage.</p>
+      <p>To re-brand colors across all 8 pages, edit the CSS variables inside <code>@theme</code> (Light) and <code>.dark</code> (Dark) in <code>src/index.css</code>:</p>
+      <div class="swatches">
+        <div class="swatch"><span class="dot" style="background:#faf8f5"></span><div><strong>Light Background</strong><br /><code>#faf8f5</code></div></div>
+        <div class="swatch"><span class="dot" style="background:#b83b3b"></span><div><strong>Light Primary</strong><br /><code>#b83b3b</code></div></div>
+        <div class="swatch"><span class="dot" style="background:#c59b5f"></span><div><strong>Light Secondary</strong><br /><code>#c59b5f</code></div></div>
+        <div class="swatch"><span class="dot" style="background:#110f0e"></span><div><strong>Dark Background</strong><br /><code>#110f0e</code></div></div>
+        <div class="swatch"><span class="dot" style="background:#e05a5a"></span><div><strong>Dark Primary</strong><br /><code>#e05a5a</code></div></div>
+        <div class="swatch"><span class="dot" style="background:#d6b078"></span><div><strong>Dark Secondary</strong><br /><code>#d6b078</code></div></div>
+      </div>
+    </section>
+
+    <section id="test-ids">
+      <h2>7. Test IDs &amp; Anchors</h2>
+      <p>Every interactive element, card, filter, and section renders both <code>id</code> and <code>data-testid</code> attributes for Playwright, Cypress, or analytics hooks. You can set a custom <code>testId</code> on any entry in <code>src/content/</code>; if omitted, <code>resolveTestId()</code> generates a deterministic slug automatically.</p>
+    </section>
+
+    <section id="replacing-images">
+      <h2>8. Replacing Images</h2>
+      <p>Drop your studio photos into <code>public/images/</code>. Either keep the existing filenames (e.g., <code>hero_dance_editorial.jpg</code>) or update the <code>image</code> paths in <code>src/content/*.json</code> and <code>src/content/*.ts</code>. For fast loading, compress photographs as JPG or WebP under 400 KB each.</p>
+    </section>
+
+    <section id="deployment">
+      <h2>9. Deployment (SPA)</h2>
+      <p>Because this template uses client-side routing (React Router), configure your static host to rewrite all routes to <code>/index.html</code>:</p>
+      <ul>
+        <li><strong>Cloudflare Pages / Netlify:</strong> Add a <code>public/_redirects</code> file containing <code>/* /index.html 200</code>.</li>
+        <li><strong>Vercel:</strong> Add a <code>vercel.json</code> rewrite from <code>/(.*)</code> to <code>/index.html</code>.</li>
+        <li><strong>Nginx:</strong> Use <code>try_files $uri $uri/ /index.html;</code>.</li>
+      </ul>
+    </section>
+
+    <section id="before-publishing">
+      <h2>10. Before Publishing Checklist</h2>
+      <ul>
+        <li>Replace <code>https://elanmovement.example.com/</code> in <code>src/content/site.json</code>, <code>public/robots.txt</code>, and <code>public/sitemap.xml</code> with your real domain.</li>
+        <li>Update phone number, studio addresses, email, and WhatsApp link in <code>site.json</code>, <code>footer.json</code>, <code>locations.ts</code>, and <code>contact.ts</code>.</li>
+        <li>Connect <code>TrialClassForm</code> in <code>src/features/contact/TrialClassForm.tsx</code> to your preferred form endpoint, booking CRM, or email webhook.</li>
+        <li>Replace the demonstration photography in <code>public/images/</code> with your studio's own photos.</li>
+      </ul>
+    </section>
+
+    <section id="troubleshooting">
+      <h2>11. Troubleshooting</h2>
+      <ul>
+        <li><strong>404 on page refresh after deploy:</strong> Ensure SPA fallback rewrites are configured on your host (see Section 9).</li>
+        <li><strong>Node version error:</strong> Verify <code>node -v</code> reports Node 20 or newer.</li>
+        <li><strong>Theme change not reflected on reload:</strong> Remember to set the desired default in <code>src/content/site.json</code> (<code>"theme": "light"</code> or <code>"dark"</code>).</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>12. Security &amp; Privacy</h2>
+      <ul>
+        <li><strong>Zero external runtime resource requests:</strong> All fonts, styles, and icons are bundled locally—no third-party CDN tracking or external font calls.</li>
+        <li><strong>Zero browser storage:</strong> The theme toggle operates strictly in memory without cookies, <code>localStorage</code>, or <code>sessionStorage</code>.</li>
+        <li><strong>Safe external links:</strong> Outbound links use <code>rel="noopener noreferrer"</code>.</li>
+      </ul>
+    </section>
+
+    <section id="credits">
+      <h2>13. Credits</h2>
+      <ul>
+        <li><strong>React, React Router, TypeScript, Vite &amp; Tailwind CSS</strong> — Core application &amp; styling framework.</li>
+        <li><strong>@fontsource</strong> — Self-hosted <em>Cormorant Garamond</em>, <em>Plus Jakarta Sans</em>, and <em>JetBrains Mono</em> fonts.</li>
+        <li><strong>react-icons</strong> — Bundled Feather &amp; Font Awesome 6 icons.</li>
+        <li><strong>Photography</strong> — Included demo images detailed in <code>LICENSE.images.txt</code>.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

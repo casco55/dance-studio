@@ -1,0 +1,33 @@
+{
+  "brand": {
+    "name": "ÉLAN",
+    "subtitle": "MOVEMENT STUDIO",
+    "ariaLabel": "Élan Movement Studio — Home",
+    "testId": "brand-logo"
+  },
+  "navLinks": [
+    { "label": "Home", "to": "/", "testId": "nav-home" },
+    { "label": "Programs", "to": "/programs", "testId": "nav-programs" },
+    { "label": "Instructors", "to": "/instructors", "testId": "nav-instructors" },
+    { "label": "Schedule", "to": "/schedule", "testId": "nav-schedule" },
+    { "label": "Locations", "to": "/locations", "testId": "nav-locations" },
+    { "label": "Pricing", "to": "/pricing", "testId": "nav-pricing" },
+    { "label": "Blog", "to": "/blog", "testId": "nav-blog" },
+    { "label": "Contact", "to": "/contact", "testId": "nav-contact" }
+  ],
+  "cta": {
+    "label": "Book Trial Class",
+    "to": "/contact",
+    "testId": "header-cta-trial"
+  },
+  "themeToggle": {
+    "lightLabel": "Switch to dark stage theme",
+    "darkLabel": "Switch to light studio theme",
+    "testId": "theme-toggle"
+  },
+  "mobileMenu": {
+    "openLabel": "Open navigation menu",
+    "closeLabel": "Close navigation menu",
+    "testId": "mobile-menu-toggle"
+  }
+}

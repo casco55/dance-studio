@@ -1,0 +1,36 @@
+{
+  "theme": "light",
+  "title": "Élan Movement Studio — Contemporary, Ballet & Urban Dance Academy",
+  "description": "An editorial movement studio offering Contemporary, Classical Ballet, Hip-Hop, Heels, and Youth Conservatory training across sunlit sprung-floor studios.",
+  "socialDescription": "Expressive technique, live musicality, and welcoming discipline across 24+ weekly dance classes. Book your first trial class at Élan Movement Studio.",
+  "url": "https://elanmovement.example.com/",
+  "ogImage": "images/hero_dance_editorial.jpg",
+  "organization": {
+    "name": "Élan Movement Studio",
+    "telephone": "+1-212-555-0194",
+    "email": "concierge@elanmovement.com",
+    "streetAddress": "148 Mercer Street, Loft 3B",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10012",
+    "addressCountry": "US",
+    "opens": "08:00",
+    "closes": "21:30"
+  },
+  "routes": {
+    "/": "Élan Movement Studio — Contemporary, Ballet & Urban Dance Academy",
+    "/programs": "Dance Programs & Youth Conservatory — Élan Movement Studio",
+    "/instructors": "Faculty & Guest Choreographers — Élan Movement Studio",
+    "/schedule": "Weekly Class Schedule — Élan Movement Studio",
+    "/locations": "Studios & Floor Spaces — Élan Movement Studio",
+    "/pricing": "Class Passes & Memberships — Élan Movement Studio",
+    "/blog": "Studio Journal & Season Showcases — Élan Movement Studio",
+    "/contact": "Book a Trial Class & Contact — Élan Movement Studio"
+  },
+  "ui": {
+    "breadcrumbHome": "Home",
+    "breadcrumbAria": "Breadcrumb",
+    "primaryNavAria": "Primary navigation",
+    "mobileNavAria": "Mobile navigation"
+  }
+}

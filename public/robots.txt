@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elanmovement.example.com/sitemap.xml

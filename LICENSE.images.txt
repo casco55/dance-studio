@@ -1,0 +1,32 @@
+IMAGE ASSETS & LICENSING NOTICE
+===============================
+
+All photographic assets located in `public/images/` were generated specifically
+for this template's preview and editorial demonstration:
+
+- hero_dance_editorial.jpg
+- program_contemporary.jpg
+- program_ballet.jpg
+- program_hiphop.jpg
+- program_heels.jpg
+- program_conditioning.jpg
+- studio_soho_grand.jpg
+- studio_williamsburg_loft.jpg
+- instructor_elena.jpg
+- instructor_marcus.jpg
+- instructor_camille.jpg
+- instructor_sora.jpg
+
+Usage & Replacement Note:
+- These AI-generated editorial demonstration images are included for preview and
+  starter layout purposes.
+- Before launching your live academy website, we recommend replacing them with
+  your own studio photography, faculty portraits, and dancer images by swapping
+  the files in `public/images/` or updating the paths in `src/content/`.
+- No stock-agency watermarked media or external hotlinked CDN image URLs are
+  used anywhere in this template.
+
+Fonts & Icons:
+- Typography is self-hosted locally via `@fontsource/cormorant-garamond`,
+  `@fontsource/plus-jakarta-sans`, and `@fontsource/jetbrains-mono` (SIL Open Font License 1.1).
+- UI icons are bundled via `react-icons` (Feather & Font Awesome 6 subsets, MIT / CC BY 4.0).

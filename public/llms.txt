@@ -1,0 +1,13 @@
+# Élan Movement Studio — Contemporary, Ballet & Urban Dance Academy
+
+> Editorial multi-page website for Élan Movement Studio, a New York dance academy offering Contemporary, Classical Ballet, Hip-Hop & Street, Heels & Commercial, Mobility & Conditioning, and Youth Conservatory training across sprung-floor studios.
+
+## Pages
+- `/`: Home — studio overview, disciplines, philosophy, interactive studio rooms preview, faculty, testimonials, trial CTA.
+- `/programs`: Filterable dance curriculum, footwear notes, Youth Conservatory (ages 6–17), and weekly rhythm snapshot.
+- `/instructors`: Resident choreographers with discipline filters, expandable stage credits, and guest masterclasses.
+- `/schedule`: Interactive weekly timetable filterable by day, style, level, and studio room.
+- `/locations`: SoHo Flagship & Williamsburg Loft specs, interactive schematic studio map, and rehearsal rentals.
+- `/pricing`: Class passes & memberships with Monthly vs. Season Term toggle, comparison matrix, and FAQ accordion.
+- `/blog`: Studio journal, seasonal showcases, audition notices, technique articles, and article reader modal.
+- `/contact`: Trial class reservation form with pre-fill support, studio concierge contacts, schematic map, and arrival FAQ.

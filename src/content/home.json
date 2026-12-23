@@ -1,0 +1,276 @@
+{
+  "hero": {
+    "eyebrow": "AUTUMN / WINTER SEASON · NEW YORK",
+    "headlinePrefix": "Where discipline becomes",
+    "headlineAccent": "fluid artistry.",
+    "description": "Train in Contemporary, Classical Ballet, Hip-Hop, and Heels choreography with touring artists inside sunlit, sprung-floor loft studios.",
+    "primaryCta": {
+      "label": "Book Your Trial Class",
+      "to": "/contact",
+      "testId": "home-hero-primary-cta"
+    },
+    "secondaryCta": {
+      "label": "Explore Weekly Schedule",
+      "to": "/schedule",
+      "testId": "home-hero-secondary-cta"
+    },
+    "image": {
+      "src": "/images/hero_dance_editorial.jpg",
+      "alt": "Contemporary dancer suspended in fluid extension inside a sunlit SoHo dance loft"
+    },
+    "spotlightCard": {
+      "eyebrow": "NEXT OPEN SESSION",
+      "title": "Contemporary Floorwork",
+      "meta": "Today · 6:30 PM · Studio A",
+      "instructor": "Elena Vance",
+      "instructorPrefix": "with",
+      "spotsLabel": "4 spots left",
+      "testId": "home-hero-spotlight"
+    },
+    "highlights": [
+      { "label": "Harlequin Sprung Floors", "icon": "sparkles", "testId": "hero-highlight-floors" },
+      { "label": "All Levels Welcome", "icon": "users", "testId": "hero-highlight-levels" },
+      { "label": "Live Accompaniment Fridays", "icon": "music", "testId": "hero-highlight-music" }
+    ]
+  },
+  "marquee": {
+    "ariaLabel": "Dance disciplines offered at Élan Movement Studio",
+    "items": [
+      { "label": "Contemporary Floorwork", "testId": "marquee-contemporary" },
+      { "label": "Classical Ballet", "testId": "marquee-ballet" },
+      { "label": "Hip-Hop & Street", "testId": "marquee-hiphop" },
+      { "label": "Heels & Commercial", "testId": "marquee-heels" },
+      { "label": "Mobility & Conditioning", "testId": "marquee-conditioning" },
+      { "label": "Youth Conservatory", "testId": "marquee-youth" }
+    ]
+  },
+  "stats": {
+    "testId": "home-stats-bar",
+    "items": [
+      { "value": 24, "suffix": "+", "label": "Weekly Classes", "detail": "Morning, evening & weekend tracks", "testId": "stat-classes" },
+      { "value": 12, "suffix": "", "label": "Dance Styles", "detail": "Classical, contemporary & urban", "testId": "stat-styles" },
+      { "value": 3, "suffix": "", "label": "Sprung-Floor Studios", "detail": "Harlequin Marley & oak floors", "testId": "stat-studios" },
+      { "value": 15, "suffix": "+", "label": "Touring Faculty", "detail": "Company dancers & choreographers", "testId": "stat-faculty" }
+    ]
+  },
+  "featuredStyles": {
+    "eyebrow": "CURATED DISCIPLINES",
+    "title": "Movement vocabularies",
+    "titleAccent": "for every body.",
+    "description": "Whether stepping onto the studio floor for the first time or refining audition repertoire, every class pairs rigorous alignment with expressive musicality.",
+    "viewAllLabel": "View all programs",
+    "viewAllTo": "/programs",
+    "cardCtaLabel": "Explore classes",
+    "items": [
+      {
+        "title": "Contemporary",
+        "level": "Open & Intermediate",
+        "duration": "75 min",
+        "summary": "Release technique, spiral floorwork, and grounded momentum built around breath and organic phrasing.",
+        "image": "/images/program_contemporary.jpg",
+        "imageAlt": "Contemporary dancer moving across a sunlit studio floor",
+        "styleKey": "Contemporary",
+        "testId": "home-style-contemporary"
+      },
+      {
+        "title": "Classical Ballet",
+        "level": "Beginner to Advanced",
+        "duration": "90 min",
+        "summary": "Anatomically mindful barre and center combinations emphasizing musicality, epaulement, and line clarity.",
+        "image": "/images/program_ballet.jpg",
+        "imageAlt": "Ballet dancer practicing refined arabesque posture at an oak barre",
+        "styleKey": "Classical Ballet",
+        "testId": "home-style-ballet"
+      },
+      {
+        "title": "Hip-Hop & Street",
+        "level": "Open Level",
+        "duration": "60 min",
+        "summary": "Grooves, footwork textures, and sharp rhythmic choreography rooted in authentic street culture.",
+        "image": "/images/program_hiphop.jpg",
+        "imageAlt": "Hip-hop dancers rehearsing urban choreography under warm studio light",
+        "styleKey": "Hip-Hop & Street",
+        "testId": "home-style-hiphop"
+      },
+      {
+        "title": "Heels & Commercial",
+        "level": "Intermediate",
+        "duration": "75 min",
+        "summary": "Stage presence, weight placement, and camera-ready phrasing designed for musical confidence.",
+        "image": "/images/program_heels.jpg",
+        "imageAlt": "Commercial and heels choreography class under warm amber spotlights",
+        "styleKey": "Heels & Commercial",
+        "testId": "home-style-heels"
+      }
+    ]
+  },
+  "philosophy": {
+    "eyebrow": "STUDIO PHILOSOPHY",
+    "title": "Artistic rigor meets",
+    "titleAccent": "human warmth.",
+    "description": "We built Élan as an antidote to overcrowded, competitive drop-in mills. Class sizes are intentionally capped so every dancer receives real feedback, safe floor mechanics, and room to explore.",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Capped Studio Ratios",
+        "description": "Every studio session is limited to 18 dancers so sightlines stay clear and corrections remain personal.",
+        "icon": "users",
+        "testId": "pillar-ratios"
+      },
+      {
+        "number": "02",
+        "title": "Joint-Safe Surfaces",
+        "description": "Triple-basket sprung subfloors topped with Harlequin Marley cushion landings and sustain career longevity.",
+        "icon": "shield",
+        "testId": "pillar-floors"
+      },
+      {
+        "number": "03",
+        "title": "Season Showcases",
+        "description": "Twice a year our community steps onto a black-box theater stage with lighting design and live cinematography.",
+        "icon": "sparkles",
+        "testId": "pillar-showcases"
+      }
+    ]
+  },
+  "spacesPreview": {
+    "eyebrow": "OUR STUDIO SPACES",
+    "title": "Architecture built",
+    "titleAccent": "for resonance.",
+    "description": "Preview our three performance-grade rooms across SoHo and Williamsburg—each calibrated for natural daylight, acoustics, and sprung impact absorption.",
+    "ctaLabel": "Explore Locations & Rentals",
+    "ctaTo": "/locations",
+    "flooringLabel": "Flooring:",
+    "rooms": [
+      {
+        "id": "studio-a",
+        "name": "Studio A — Grand Marley",
+        "location": "SoHo Flagship",
+        "dimensions": "2,400 sq ft · 16 ft ceilings",
+        "floor": "Harlequin Cascade Marley over sprung subfloor",
+        "capacity": "Up to 22 dancers",
+        "description": "Our flagship rehearsal hall flooded with southern light, lined with solid white-oak barres and a custom studio monitor array.",
+        "image": "/images/studio_soho_grand.jpg",
+        "imageAlt": "Grand Marley Hall at SoHo Flagship with oak barres and tall windows",
+        "testId": "home-space-studio-a"
+      },
+      {
+        "id": "studio-b",
+        "name": "Studio B — Sunlit Loft",
+        "location": "Williamsburg Loft",
+        "dimensions": "1,650 sq ft · Arched windows",
+        "floor": "Honey-oak sprung hardwood",
+        "capacity": "Up to 16 dancers",
+        "description": "An intimate, warmly lit loft crafted for contemporary floorwork, mobility labs, and private coaching sessions.",
+        "image": "/images/studio_williamsburg_loft.jpg",
+        "imageAlt": "Sunlit Williamsburg Loft with warm honey-oak sprung floor",
+        "testId": "home-space-studio-b"
+      },
+      {
+        "id": "studio-c",
+        "name": "Studio C — Black Box Lab",
+        "location": "SoHo Flagship",
+        "dimensions": "1,400 sq ft · Dimmable stage rig",
+        "floor": "Matte charcoal sprung Marley",
+        "capacity": "Up to 14 dancers",
+        "description": "Designed for commercial heels, street choreography, and showcase filming with warm theatrical spotlights.",
+        "image": "/images/program_heels.jpg",
+        "imageAlt": "Black Box Lab illuminated by warm theatrical spotlights",
+        "testId": "home-space-studio-c"
+      }
+    ]
+  },
+  "featuredFaculty": {
+    "eyebrow": "RESIDENT CHOREOGRAPHERS",
+    "title": "Guided by active",
+    "titleAccent": "stage artists.",
+    "description": "Our faculty performs with contemporary companies, touring ensembles, and international festivals—bringing living repertoire straight into the room.",
+    "ctaLabel": "Meet the Full Faculty",
+    "ctaTo": "/instructors",
+    "members": [
+      {
+        "name": "Elena Vance",
+        "role": "Artistic Director · Contemporary",
+        "credits": "Former Soloist, Nederlands Dans Theater II",
+        "image": "/images/instructor_elena.jpg",
+        "imageAlt": "Portrait of Elena Vance, Artistic Director",
+        "testId": "home-faculty-elena"
+      },
+      {
+        "name": "Marcus Thorne",
+        "role": "Lead Choreographer · Hip-Hop & Street",
+        "credits": "Tour Choreographer · Lincoln Center Festival",
+        "image": "/images/instructor_marcus.jpg",
+        "imageAlt": "Portrait of Marcus Thorne, Hip-Hop Director",
+        "testId": "home-faculty-marcus"
+      },
+      {
+        "name": "Camille Laurent",
+        "role": "Ballet Mistress · Classical Ballet",
+        "credits": "Paris Opera Ballet School · Lyon Opéra Ballet",
+        "image": "/images/instructor_camille.jpg",
+        "imageAlt": "Portrait of Camille Laurent, Ballet Mistress",
+        "testId": "home-faculty-camille"
+      },
+      {
+        "name": "Sora Takahashi",
+        "role": "Senior Faculty · Heels & Commercial",
+        "credits": "Global Arena Tours · Fashion Week Movement",
+        "image": "/images/instructor_sora.jpg",
+        "imageAlt": "Portrait of Sora Takahashi, Commercial Choreographer",
+        "testId": "home-faculty-sora"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "DANCER VOICES",
+    "title": "Stories from",
+    "titleAccent": "the studio floor.",
+    "description": "Adult beginners, pre-professional youth, and working artists share how Élan reshaped their relationship with movement.",
+    "prevLabel": "Previous testimonial",
+    "nextLabel": "Next testimonial",
+    "dotAriaPrefix": "View testimonial",
+    "slidesAriaLabel": "Testimonial slides",
+    "items": [
+      {
+        "quote": "I returned to ballet after eight years away feeling nervous. Camille's attention to alignment and Elena's contemporary lab made me feel seen from day one—my posture and confidence transformed within two months.",
+        "author": "Clara Hendriks",
+        "role": "Unlimited Member · Contemporary & Ballet",
+        "season": "Member since 2024",
+        "testId": "testimonial-clara"
+      },
+      {
+        "quote": "Marcus runs the most electric Hip-Hop room in the city. Zero ego, deeply musical breakdowns, and enough space on the Marley floor to actually travel across combinations.",
+        "author": "Devon Alverez",
+        "role": "8-Class Monthly · Hip-Hop & Conditioning",
+        "season": "Member since 2025",
+        "testId": "testimonial-devon"
+      },
+      {
+        "quote": "Enrolling our daughter in the Youth Conservatory was the best decision we made this year. The faculty balances real classical discipline with joy, injury prevention, and genuine mentorship.",
+        "author": "Naomi & David Chen",
+        "role": "Youth Conservatory Parents",
+        "season": "Conservatory Track",
+        "testId": "testimonial-chen"
+      },
+      {
+        "quote": "Sora's Heels & Commercial intensive gave me the poise and camera phrasing I needed to book my first live stage showcase. The Black Box lighting nights feel like a real production.",
+        "author": "Maya Pellegrini",
+        "role": "Performing Artist · Heels & Contemporary",
+        "season": "Autumn Showcase Cast",
+        "testId": "testimonial-maya"
+      }
+    ]
+  },
+  "closingCta": {
+    "eyebrow": "FIRST CLASS EXPERIENCE",
+    "title": "Step onto the floor",
+    "titleAccent": "this week.",
+    "description": "Reserve an introductory trial class in any open-level style—includes a quick studio tour and personalized class path from our faculty concierge.",
+    "primaryLabel": "Book Your Trial Class",
+    "primaryTo": "/contact",
+    "secondaryLabel": "View Class Passes",
+    "secondaryTo": "/pricing",
+    "testId": "home-closing-cta"
+  }
+}

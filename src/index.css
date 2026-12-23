@@ -1,0 +1,479 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  ============================================================================
+  ÉLAN MOVEMENT STUDIO — BRAND PALETTE & MOTION TOKENS
+  ----------------------------------------------------------------------------
+  Edit the semantic tokens inside @theme (Light — Warm Ivory default) and
+  .dark (Dark — Evening Stage) to re-theme all 8 pages in seconds.
+  ============================================================================
+*/
+@theme {
+  /* --- Core Editorial Brand Accents --- */
+  --color-primary: #b83b3b;
+  --color-primary-hover: #9e2f2f;
+  --color-on-primary: #faf8f5;
+  --color-primary-container: #f8e4e4;
+  --color-on-primary-container: #6b1d1d;
+
+  --color-secondary: #c59b5f;
+  --color-secondary-hover: #ad8449;
+  --color-on-secondary: #181412;
+  --color-secondary-container: #f5ecdc;
+  --color-on-secondary-container: #5c431f;
+
+  /* --- Semantic Feedback --- */
+  --color-success: #2f6f4e;
+  --color-success-container: #e3f2ea;
+  --color-warning: #9c621c;
+  --color-warning-container: #fbf0dd;
+
+  /* --- Light Mode Surfaces & Ink (default theme) --- */
+  --color-background: #faf8f5;
+  --color-on-background: #181412;
+  --color-surface: #ffffff;
+  --color-on-surface: #181412;
+  --color-surface-container: #f2ede6;
+  --color-surface-container-high: #e8e0d6;
+  --color-on-surface-variant: #635a55;
+  --color-outline: #cfc5b9;
+  --color-outline-variant: #e5ddd3;
+  --color-inverse-surface: #181412;
+  --color-inverse-on-surface: #faf8f5;
+
+  /* --- Typography Families (self-hosted via @fontsource) --- */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* --- Typographic Scale (rem-only, responsive & accessible) --- */
+  --text-display-xl: 4.25rem;
+  --text-display-xl--line-height: 1.02;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-lg: 3.25rem;
+  --text-display-lg--line-height: 1.06;
+  --text-display-lg--letter-spacing: -0.015em;
+  --text-headline-lg: 2.5rem;
+  --text-headline-lg--line-height: 1.12;
+  --text-headline-lg--letter-spacing: -0.01em;
+  --text-headline-md: 1.75rem;
+  --text-headline-md--line-height: 1.22;
+  --text-headline-md--letter-spacing: -0.005em;
+  --text-headline-sm: 1.375rem;
+  --text-headline-sm--line-height: 1.3;
+  --text-body-lg: 1.0625rem;
+  --text-body-lg--line-height: 1.68;
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.62;
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.52;
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.35;
+  --text-mono-md--letter-spacing: 0.1em;
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1.3;
+  --text-mono-sm--letter-spacing: 0.12em;
+
+  /* --- Radii --- */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 999rem;
+}
+
+/* Dark theme overrides — Evening Stage Charcoal & Warm Crimson/Champagne */
+.dark {
+  --color-primary: #e05a5a;
+  --color-primary-hover: #eb7373;
+  --color-on-primary: #110f0e;
+  --color-primary-container: #3d1d1d;
+  --color-on-primary-container: #f9d8d8;
+
+  --color-secondary: #d6b078;
+  --color-secondary-hover: #e3c291;
+  --color-on-secondary: #110f0e;
+  --color-secondary-container: #332818;
+  --color-on-secondary-container: #f4e2c6;
+
+  --color-success: #5bbf88;
+  --color-success-container: #143223;
+  --color-warning: #e5aa52;
+  --color-warning-container: #382710;
+
+  --color-background: #110f0e;
+  --color-on-background: #f5f0eb;
+  --color-surface: #1b1715;
+  --color-on-surface: #f5f0eb;
+  --color-surface-container: #26211e;
+  --color-surface-container-high: #312a26;
+  --color-on-surface-variant: #a89f99;
+  --color-outline: #473e38;
+  --color-outline-variant: #2e2824;
+  --color-inverse-surface: #f5f0eb;
+  --color-inverse-on-surface: #110f0e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+/* --- Editorial Stage Lighting & Ambient Surfaces --- */
+.elan-stage-mesh {
+  background-image:
+    radial-gradient(
+      44rem 30rem at 86% 14%,
+      color-mix(in srgb, var(--color-secondary) 16%, transparent),
+      transparent 72%
+    ),
+    radial-gradient(
+      38rem 26rem at 12% 84%,
+      color-mix(in srgb, var(--color-primary) 11%, transparent),
+      transparent 72%
+    );
+}
+
+.elan-glass-header {
+  background-color: color-mix(in srgb, var(--color-background) 88%, transparent);
+  backdrop-filter: blur(0.875rem);
+  -webkit-backdrop-filter: blur(0.875rem);
+}
+
+/* --- Editorial Hover Choreography --- */
+.elan-card-lift {
+  transition:
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 240ms ease;
+  will-change: transform;
+}
+
+.elan-card-lift:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 1.125rem 2.5rem -1rem
+    color-mix(in srgb, var(--color-on-background) 18%, transparent);
+  border-color: color-mix(in srgb, var(--color-secondary) 55%, var(--color-outline-variant));
+}
+
+.elan-cta-stage {
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.elan-cta-stage:hover {
+  transform: translateY(-0.125rem);
+  box-shadow: 0 0.75rem 1.75rem -0.5rem
+    color-mix(in srgb, var(--color-primary) 42%, transparent);
+}
+
+.elan-cta-stage:active {
+  transform: translateY(0);
+}
+
+.elan-image-zoom {
+  transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.group:hover .elan-image-zoom {
+  transform: scale(1.045);
+}
+
+/* Editorial center-out nav underline */
+.elan-nav-link {
+  position: relative;
+}
+
+.elan-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.25rem;
+  height: 1px;
+  background-color: var(--color-primary);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.elan-nav-link:hover::after,
+.elan-nav-link[aria-current='page']::after {
+  transform: scaleX(1);
+}
+
+/* --- Editorial Discipline Marquee --- */
+@keyframes elan-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.elan-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: elan-marquee 34s linear infinite;
+}
+
+.elan-marquee-shell:hover .elan-marquee-track,
+.elan-marquee-shell:focus-within .elan-marquee-track {
+  animation-play-state: paused;
+}
+
+/* --- Choreographed Testimonial Ballet Leap & Silent Soft Landing (No Bounce) --- */
+@keyframes elan-leap-from-right {
+  0% {
+    opacity: 0;
+    transform: translate3d(5.5rem, -2.6rem, 0) rotate(1.5deg) scale(0.97);
+    box-shadow: 0 2rem 3.25rem -1rem
+      color-mix(in srgb, var(--color-on-background) 18%, transparent);
+  }
+  38% {
+    opacity: 1;
+    transform: translate3d(1.35rem, -1.05rem, 0) rotate(0.45deg) scale(0.992);
+    box-shadow: 0 1.4rem 2.4rem -0.9rem
+      color-mix(in srgb, var(--color-on-background) 14%, transparent);
+  }
+  72% {
+    opacity: 1;
+    transform: translate3d(0.12rem, -0.18rem, 0) rotate(0.06deg) scale(0.999);
+    box-shadow: 0 0.65rem 1.4rem -0.6rem
+      color-mix(in srgb, var(--color-on-background) 9%, transparent);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+    box-shadow: 0 0.25rem 0.75rem -0.35rem
+      color-mix(in srgb, var(--color-on-background) 6%, transparent);
+  }
+}
+
+@keyframes elan-leap-from-left {
+  0% {
+    opacity: 0;
+    transform: translate3d(-5.5rem, -2.6rem, 0) rotate(-1.5deg) scale(0.97);
+    box-shadow: 0 2rem 3.25rem -1rem
+      color-mix(in srgb, var(--color-on-background) 18%, transparent);
+  }
+  38% {
+    opacity: 1;
+    transform: translate3d(-1.35rem, -1.05rem, 0) rotate(-0.45deg) scale(0.992);
+    box-shadow: 0 1.4rem 2.4rem -0.9rem
+      color-mix(in srgb, var(--color-on-background) 14%, transparent);
+  }
+  72% {
+    opacity: 1;
+    transform: translate3d(-0.12rem, -0.18rem, 0) rotate(-0.06deg) scale(0.999);
+    box-shadow: 0 0.65rem 1.4rem -0.6rem
+      color-mix(in srgb, var(--color-on-background) 9%, transparent);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+    box-shadow: 0 0.25rem 0.75rem -0.35rem
+      color-mix(in srgb, var(--color-on-background) 6%, transparent);
+  }
+}
+
+.elan-testimonial-leap-next {
+  transform-origin: center bottom;
+  will-change: transform, opacity;
+  animation: elan-leap-from-right 760ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.elan-testimonial-leap-prev {
+  transform-origin: center bottom;
+  will-change: transform, opacity;
+  animation: elan-leap-from-left 760ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* --- Smooth CSS Grid Accordion --- */
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.accordion-panel[data-open='true'] {
+  grid-template-rows: 1fr;
+}
+
+.accordion-panel > div {
+  overflow: hidden;
+}
+
+/* --- Choreographed Scroll Reveals --- */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(1.375rem);
+  transition-property: opacity, transform;
+  transition-duration: 680ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-curtain {
+  opacity: 0;
+  clip-path: inset(8% 0 0 0);
+  transform: scale(1.02);
+  transition-property: opacity, clip-path, transform;
+  transition-duration: 780ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--delay, 0ms);
+  will-change: opacity, clip-path, transform;
+}
+
+.reveal-curtain.is-visible {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+  transform: scale(1);
+}
+
+.reveal-line {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 720ms cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0ms);
+}
+
+.reveal-line.is-visible {
+  transform: scaleX(1);
+}
+
+.delay-75 {
+  --delay: 75ms;
+}
+
+.delay-150 {
+  --delay: 150ms;
+}
+
+.delay-225 {
+  --delay: 225ms;
+}
+
+.delay-300 {
+  --delay: 300ms;
+}
+
+/* --- Native View Transitions API ("Stage Glide") --- */
+@keyframes elan-stage-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-0.625rem);
+  }
+}
+
+@keyframes elan-stage-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.125rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.site-header-transition {
+  view-transition-name: site-header;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  animation: 190ms ease-in both elan-stage-out;
+}
+
+::view-transition-new(root) {
+  animation: 360ms cubic-bezier(0.22, 1, 0.36, 1) 45ms both elan-stage-in;
+}
+
+@supports not (view-transition-name: site-header) {
+  .page-content-transition {
+    animation: 340ms cubic-bezier(0.22, 1, 0.36, 1) both elan-stage-in;
+  }
+}
+
+/* --- Accessibility: Focus & Reduced Motion --- */
+*:focus-visible {
+  outline: 0.125rem solid var(--color-primary);
+  outline-offset: 0.125rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal-on-scroll,
+  .reveal-curtain,
+  .reveal-line {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .elan-marquee-track,
+  .elan-testimonial-leap-next,
+  .elan-testimonial-leap-prev {
+    animation: none !important;
+  }
+
+  .elan-card-lift:hover,
+  .elan-cta-stage:hover,
+  .group:hover .elan-image-zoom {
+    transform: none !important;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  .page-content-transition {
+    animation: none !important;
+  }
+}

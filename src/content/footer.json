@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "name": "ÉLAN",
+    "subtitle": "MOVEMENT STUDIO",
+    "description": "Contemporary, Classical Ballet, and Urban Dance academy rooted in anatomical longevity, live musicality, and expressive choreography."
+  },
+  "columns": [
+    {
+      "title": "Academy",
+      "testId": "footer-col-academy",
+      "links": [
+        { "label": "Home", "to": "/", "testId": "footer-link-home" },
+        { "label": "Dance Programs", "to": "/programs", "testId": "footer-link-programs" },
+        { "label": "Faculty & Choreographers", "to": "/instructors", "testId": "footer-link-instructors" },
+        { "label": "Weekly Schedule", "to": "/schedule", "testId": "footer-link-schedule" }
+      ]
+    },
+    {
+      "title": "Studios & Passes",
+      "testId": "footer-col-studios",
+      "links": [
+        { "label": "Locations & Spaces", "to": "/locations", "testId": "footer-link-locations" },
+        { "label": "Passes & Memberships", "to": "/pricing", "testId": "footer-link-pricing" },
+        { "label": "Studio Journal", "to": "/blog", "testId": "footer-link-blog" },
+        { "label": "Book a Trial Class", "to": "/contact", "testId": "footer-link-contact" }
+      ]
+    },
+    {
+      "title": "Contact",
+      "testId": "footer-col-contact",
+      "links": [
+        { "label": "148 Mercer St, Loft 3B, NY", "to": "/locations", "testId": "footer-link-address" },
+        { "label": "+1 (212) 555-0194", "to": "tel:+12125550194", "external": true, "testId": "footer-link-phone" },
+        { "label": "concierge@elanmovement.com", "to": "mailto:concierge@elanmovement.com", "external": true, "testId": "footer-link-email" }
+      ]
+    }
+  ],
+  "hours": {
+    "title": "Studio Hours",
+    "entries": [
+      { "days": "Mon – Fri", "time": "08:00 AM – 09:30 PM", "testId": "footer-hours-weekday" },
+      { "days": "Sat – Sun", "time": "09:00 AM – 07:00 PM", "testId": "footer-hours-weekend" }
+    ]
+  },
+  "socials": [
+    { "label": "Instagram", "href": "https://instagram.com", "icon": "instagram", "testId": "footer-social-instagram" },
+    { "label": "YouTube", "href": "https://youtube.com", "icon": "youtube", "testId": "footer-social-youtube" },
+    { "label": "TikTok", "href": "https://tiktok.com", "icon": "tiktok", "testId": "footer-social-tiktok" }
+  ],
+  "legal": {
+    "copyright": "© 2026 Élan Movement Studio. All rights reserved.",
+    "tagline": "Sprung Harlequin Marley Floors · Open & Conservatory Training"
+  }
+}
